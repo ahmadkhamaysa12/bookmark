@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bookmark App</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-light">
+    <div class="container mt-5">
+      <div class="card shadow">
+        <div class="card-body">
+          <h3 class="text-center mb-4">Bookmark Manager</h3>
+
+          <form class="bookmark">
+            <input
+              type="text"
+              class="form-control mb-2"
+              placeholder="Site Name"
+              required
+            />
+            <input
+              type="text"
+              class="form-control mb-2"
+              placeholder="Site URL"
+              required
+            />
+            <input
+              type="email"
+              class="form-control mb-2"
+              placeholder="Email"
+              required
+            />
+            <input
+              type="password"
+              class="form-control mb-3"
+              placeholder="Password"
+              required
+            />
+
+            <div class="d-flex gap-2">
+              <button type="submit" class="btn btn-primary w-100">Save</button>
+              <button type="button" id="deleteAll" class="btn btn-danger w-100">
+                Delete All
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <table class="table table-striped table-bordered mt-4 text-center">
+        <thead class="table-dark">
+          <tr>
+            <th>Name</th>
+            <th>URL</th>
+            <th>Email</th>
+            <th>Password</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody class="siteData"></tbody>
+      </table>
+    </div>
+
+    <script src="java.js"></script>
+  </body>
+</html>
